@@ -64,6 +64,7 @@ for detailed information on how to contribute source code.
 
 Copyright (c) 2026 Ed-Fi Alliance, LLC and contributors.
 
+
 Licensed under the [Apache License, Version 2.0](./LICENSE) (the "License").
 
 Unless required by applicable law or agreed to in writing, software distributed
